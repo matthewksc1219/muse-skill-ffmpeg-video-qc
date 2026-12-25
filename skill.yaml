@@ -1,0 +1,5 @@
+name: ffmpeg_video_qc
+title: FFmpeg 影片剪接與 QC
+description: 用本地 FFmpeg 做影片探測、剪接、字幕、響度、轉直式同交付驗證，先 dry-run、唔覆寫原檔。
+category: Media
+include_in_prompt: true
